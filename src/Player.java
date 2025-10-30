@@ -34,22 +34,22 @@ public class Player {
         this.playerId = playerId;
     }
 
-    //getter af name
+    //getter af navn
     public String getName() {
         return name;
     }
 
-    //setter af name
+    //setter af navn
     public void setName(String name) {
         this.name = name;
     }
 
-    //getter af age
+    //getter af alder
     public int getAge() {
         return age;
     }
 
-    //setter af age
+    //setter af alder
     public void setAge(int age) {
         this.age = age;
     }
@@ -57,11 +57,6 @@ public class Player {
     //getter af score
     public double getScore() {
         return score;
-    }
-
-    //setter af score
-    public void setScore(double score) {
-        this.score = score;
     }
 
     //display af spiller

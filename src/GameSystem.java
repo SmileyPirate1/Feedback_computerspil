@@ -39,7 +39,8 @@ public class GameSystem {
     public void updatePlayerScore(int playerId, double newScore) {
         for (int i = 0; i < players.length; i++){
             if (playerId == players[i].getPlayerId()){
-                players[i].setScore(newScore);
+                players[i].updateScore(newScore);
+                boolean scoreUpdated = true;
                 return;
             }
         }
@@ -55,7 +56,7 @@ public class GameSystem {
         return null;
     }
 
-    //Vi finder topPlayer//
+    //Vi finder playerById
     public Player findPlayerById(int playerId) {
         for (int i = 0; i < playerCount; i++) {
             if (players[i].getPlayerId() == playerId) {
@@ -65,7 +66,7 @@ public class GameSystem {
         return null;
     }
 
-    //Methode for at beregne total revenue //
+    //Methode for at beregne totalRevenue //
     public double calculateTotalRevenue(Game[] games) {
         double totalRevenue = 0;
         for (int i = 0; i < games.length; i++) {
@@ -74,7 +75,7 @@ public class GameSystem {
         return totalRevenue;
     }
 
-    //Vi finder topscore//
+    //Vi finder topScore//
     public Player findTopScoringPlayer(Player[] players) {
         Player topPlayer = players[0];
         for (int i = 0; i < players.length; i++) {

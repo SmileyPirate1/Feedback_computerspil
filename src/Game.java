@@ -12,7 +12,7 @@ public class Game {
         this.price = price;
     }
 
-    //Creates alle 'getters' //
+    //Opretter alle 'getters' //
     public int getGameId() {
         return gameId;
     }
@@ -29,25 +29,17 @@ public class Game {
         return price;
     }
 
-    //Creates alle setters //
-    public int setGameId(int gameId) {
-        this.gameId = gameId;
-        return gameId;
-    }
-
-    public String setTitle(String title) {
+    //Opretter alle setters //
+    public void setTitle(String title) {
         this.title = title;
-        return title;
     }
 
-    public String setGenre(String genre) {
+    public void setGenre(String genre) {
         this.genre = genre;
-        return genre;
     }
 
-    public double setPrice(double price) {
+    public void setPrice(double price) {
         this.price = price;
-        return price;
     }
 
     // Methode til at print details //
